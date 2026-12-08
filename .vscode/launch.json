@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Selective Extension",
+      "type": "extensionHost",
+      "request": "launch",
+      "preLaunchTask": "prepare:extension",
+      "args": [
+        "--extensionDevelopmentPath=${workspaceFolder}/extensions/${input:extensionName}"
+      ],
+      "outFiles": [
+        "${workspaceFolder}/extensions/${input:extensionName}/out/**/*.js"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "extensionName",
+      "type": "promptString",
+      "description": "起動する拡張機能のフォルダ名を入力（例: macro_viewer）",
+      "default": "macro_viewer"
+    }
+  ]
+}

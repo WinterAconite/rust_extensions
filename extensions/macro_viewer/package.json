@@ -1,0 +1,21 @@
+{
+  "name": "macro_viewer",
+  "displayName": "Macro Viewer",
+  "description": "output macro result",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onLanguage:rust"
+  ],
+  "scripts": {
+    "build": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "dependencies": {
+    "common": "workspace:*"
+  }
+}
